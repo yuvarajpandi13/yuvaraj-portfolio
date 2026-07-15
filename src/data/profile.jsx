@@ -8,7 +8,7 @@ export const profile = {
   objective:
     "I'm enthusiastic about taking on challenging positions where I can apply my skills to contribute significantly to the organization's success.",
   skills: ['C#', 'Java', 'JavaScript', 'SQL'],
-  currentCourse: 'JAVA FULLSTACK course at UNIQ Technology',
+  currentCourse: 'Python FULLSTACK course at SDLC',
   certifications: [
     'Python Certification Course — SDLC',
     'DOTNET Certification Course — Neolysi Technology',
